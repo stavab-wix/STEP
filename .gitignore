@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+.data/
+.DS_Store
+*.log
+.wix/
+.wrangler/
+
+# on-device voice engine for the pitch video
+pitch-video/.venv-tts/

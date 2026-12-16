@@ -1,0 +1,289 @@
+{
+  "generatedFor": "2026-10-05",
+  "tables": [
+    {
+      "name": "customers",
+      "rows": 13760,
+      "bytes": 252568,
+      "columns": [
+        {
+          "name": "customer_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "first_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "last_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "phone",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "birth_year",
+          "type": "BIGINT"
+        },
+        {
+          "name": "signup_date",
+          "type": "DATE"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "acquisition_channel",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "acquisition_campaign_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "signup_platform",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "marketing_opt_in",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "subscriptions",
+      "rows": 13760,
+      "bytes": 64281,
+      "columns": [
+        {
+          "name": "subscription_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "customer_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "plan",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "start_date",
+          "type": "DATE"
+        },
+        {
+          "name": "end_date",
+          "type": "DATE"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cancel_reason",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "rows": 262490,
+      "bytes": 2080113,
+      "columns": [
+        {
+          "name": "order_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "customer_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "order_ts",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "currency",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "gross_amount",
+          "type": "BIGINT"
+        },
+        {
+          "name": "discount_amount",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "refund_amount",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "payment_provider",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "marketing_campaigns",
+      "rows": 66,
+      "bytes": 2106,
+      "columns": [
+        {
+          "name": "campaign_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "channel",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "start_date",
+          "type": "DATE"
+        },
+        {
+          "name": "end_date",
+          "type": "DATE"
+        },
+        {
+          "name": "currency",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "marketing_spend",
+      "rows": 3687,
+      "bytes": 18202,
+      "columns": [
+        {
+          "name": "date",
+          "type": "DATE"
+        },
+        {
+          "name": "campaign_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "channel",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "spend",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "currency",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "app_events_daily",
+      "rows": 3026,
+      "bytes": 12550,
+      "columns": [
+        {
+          "name": "date",
+          "type": "DATE"
+        },
+        {
+          "name": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "app_version",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sessions",
+          "type": "BIGINT"
+        },
+        {
+          "name": "signup_started",
+          "type": "BIGINT"
+        },
+        {
+          "name": "signup_completed",
+          "type": "BIGINT"
+        }
+      ]
+    },
+    {
+      "name": "support_tickets",
+      "rows": 12866,
+      "bytes": 118125,
+      "columns": [
+        {
+          "name": "ticket_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "customer_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "subject",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "csat",
+          "type": "BIGINT"
+        }
+      ]
+    },
+    {
+      "name": "fx_rates",
+      "rows": 68,
+      "bytes": 949,
+      "columns": [
+        {
+          "name": "month",
+          "type": "DATE"
+        },
+        {
+          "name": "currency",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "rate_to_ils",
+          "type": "DOUBLE"
+        }
+      ]
+    }
+  ]
+}

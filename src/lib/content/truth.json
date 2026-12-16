@@ -1,0 +1,604 @@
+{
+  "periods": {
+    "q3_2026": {
+      "from": "2026-07-01",
+      "to": "2026-10-01",
+      "revenue_net_ils": 11683132,
+      "orders": 40350,
+      "aov_ils": 289.54,
+      "by_country": {
+        "IL": {
+          "revenue_ils": 9640402,
+          "orders": 31956
+        },
+        "UK": {
+          "revenue_ils": 2042731,
+          "orders": 8394
+        }
+      },
+      "active_subs_end": 4464,
+      "active_subs_start": 4227,
+      "cancellations": 1893,
+      "new_subs": 2130,
+      "churn_rate": 0.4478,
+      "variants": {
+        "dup0_fx1_canc0_net": {
+          "revenue": 11683132,
+          "orders": 40350
+        },
+        "dup0_fx1_canc0_after_discount": {
+          "revenue": 11943683,
+          "orders": 40350
+        },
+        "dup0_fx1_canc0_gross": {
+          "revenue": 12402220,
+          "orders": 40350
+        },
+        "dup0_fx1_canc1_net": {
+          "revenue": 11823334,
+          "orders": 40807
+        },
+        "dup0_fx1_canc1_after_discount": {
+          "revenue": 12083884,
+          "orders": 40807
+        },
+        "dup0_fx1_canc1_gross": {
+          "revenue": 12544258,
+          "orders": 40807
+        },
+        "dup0_fx0_canc0_net": {
+          "revenue": 10076280,
+          "orders": 40350
+        },
+        "dup0_fx0_canc0_after_discount": {
+          "revenue": 10247361,
+          "orders": 40350
+        },
+        "dup0_fx0_canc0_gross": {
+          "revenue": 10573822,
+          "orders": 40350
+        },
+        "dup0_fx0_canc1_net": {
+          "revenue": 10196446,
+          "orders": 40807
+        },
+        "dup0_fx0_canc1_after_discount": {
+          "revenue": 10367527,
+          "orders": 40807
+        },
+        "dup0_fx0_canc1_gross": {
+          "revenue": 10695648,
+          "orders": 40807
+        },
+        "dup1_fx1_canc0_net": {
+          "revenue": 12334238,
+          "orders": 42557
+        },
+        "dup1_fx1_canc0_after_discount": {
+          "revenue": 12594789,
+          "orders": 42557
+        },
+        "dup1_fx1_canc0_gross": {
+          "revenue": 13079448,
+          "orders": 42557
+        },
+        "dup1_fx1_canc1_net": {
+          "revenue": 12474440,
+          "orders": 43014
+        },
+        "dup1_fx1_canc1_after_discount": {
+          "revenue": 12734991,
+          "orders": 43014
+        },
+        "dup1_fx1_canc1_gross": {
+          "revenue": 13221486,
+          "orders": 43014
+        },
+        "dup1_fx0_canc0_net": {
+          "revenue": 10636425,
+          "orders": 42557
+        },
+        "dup1_fx0_canc0_after_discount": {
+          "revenue": 10807506,
+          "orders": 42557
+        },
+        "dup1_fx0_canc0_gross": {
+          "revenue": 11152890,
+          "orders": 42557
+        },
+        "dup1_fx0_canc1_net": {
+          "revenue": 10756590,
+          "orders": 43014
+        },
+        "dup1_fx0_canc1_after_discount": {
+          "revenue": 10927671,
+          "orders": 43014
+        },
+        "dup1_fx0_canc1_gross": {
+          "revenue": 11274716,
+          "orders": 43014
+        }
+      }
+    },
+    "q2_2026": {
+      "from": "2026-04-01",
+      "to": "2026-07-01",
+      "revenue_net_ils": 11371390,
+      "orders": 40273,
+      "aov_ils": 282.36,
+      "by_country": {
+        "IL": {
+          "revenue_ils": 10040769,
+          "orders": 34722
+        },
+        "UK": {
+          "revenue_ils": 1330622,
+          "orders": 5551
+        }
+      },
+      "active_subs_end": 4227,
+      "active_subs_start": 3472,
+      "cancellations": 1528,
+      "new_subs": 2283,
+      "churn_rate": 0.4401,
+      "variants": {
+        "dup0_fx1_canc0_net": {
+          "revenue": 11371390,
+          "orders": 40273
+        },
+        "dup0_fx1_canc0_after_discount": {
+          "revenue": 11585867,
+          "orders": 40273
+        },
+        "dup0_fx1_canc0_gross": {
+          "revenue": 12067925,
+          "orders": 40273
+        },
+        "dup0_fx1_canc1_net": {
+          "revenue": 11501871,
+          "orders": 40716
+        },
+        "dup0_fx1_canc1_after_discount": {
+          "revenue": 11716348,
+          "orders": 40716
+        },
+        "dup0_fx1_canc1_gross": {
+          "revenue": 12200004,
+          "orders": 40716
+        },
+        "dup0_fx0_canc0_net": {
+          "revenue": 10327463,
+          "orders": 40273
+        },
+        "dup0_fx0_canc0_after_discount": {
+          "revenue": 10491702,
+          "orders": 40273
+        },
+        "dup0_fx0_canc0_gross": {
+          "revenue": 10869047,
+          "orders": 40273
+        },
+        "dup0_fx0_canc1_net": {
+          "revenue": 10448436,
+          "orders": 40716
+        },
+        "dup0_fx0_canc1_after_discount": {
+          "revenue": 10612675,
+          "orders": 40716
+        },
+        "dup0_fx0_canc1_gross": {
+          "revenue": 10991306,
+          "orders": 40716
+        },
+        "dup1_fx1_canc0_net": {
+          "revenue": 11371390,
+          "orders": 40273
+        },
+        "dup1_fx1_canc0_after_discount": {
+          "revenue": 11585867,
+          "orders": 40273
+        },
+        "dup1_fx1_canc0_gross": {
+          "revenue": 12067925,
+          "orders": 40273
+        },
+        "dup1_fx1_canc1_net": {
+          "revenue": 11501871,
+          "orders": 40716
+        },
+        "dup1_fx1_canc1_after_discount": {
+          "revenue": 11716348,
+          "orders": 40716
+        },
+        "dup1_fx1_canc1_gross": {
+          "revenue": 12200004,
+          "orders": 40716
+        },
+        "dup1_fx0_canc0_net": {
+          "revenue": 10327463,
+          "orders": 40273
+        },
+        "dup1_fx0_canc0_after_discount": {
+          "revenue": 10491702,
+          "orders": 40273
+        },
+        "dup1_fx0_canc0_gross": {
+          "revenue": 10869047,
+          "orders": 40273
+        },
+        "dup1_fx0_canc1_net": {
+          "revenue": 10448436,
+          "orders": 40716
+        },
+        "dup1_fx0_canc1_after_discount": {
+          "revenue": 10612675,
+          "orders": 40716
+        },
+        "dup1_fx0_canc1_gross": {
+          "revenue": 10991306,
+          "orders": 40716
+        }
+      }
+    },
+    "q3_2025": {
+      "from": "2025-07-01",
+      "to": "2025-10-01",
+      "revenue_net_ils": 6975375,
+      "orders": 24055,
+      "aov_ils": 289.98,
+      "by_country": {
+        "IL": {
+          "revenue_ils": 6975375,
+          "orders": 24055
+        }
+      },
+      "active_subs_end": 2663,
+      "active_subs_start": 2427,
+      "cancellations": 774,
+      "new_subs": 1010,
+      "churn_rate": 0.3189,
+      "variants": {
+        "dup0_fx1_canc0_net": {
+          "revenue": 6975375,
+          "orders": 24055
+        },
+        "dup0_fx1_canc0_after_discount": {
+          "revenue": 7083541,
+          "orders": 24055
+        },
+        "dup0_fx1_canc0_gross": {
+          "revenue": 7306394,
+          "orders": 24055
+        },
+        "dup0_fx1_canc1_net": {
+          "revenue": 7056752,
+          "orders": 24329
+        },
+        "dup0_fx1_canc1_after_discount": {
+          "revenue": 7164917,
+          "orders": 24329
+        },
+        "dup0_fx1_canc1_gross": {
+          "revenue": 7388840,
+          "orders": 24329
+        },
+        "dup0_fx0_canc0_net": {
+          "revenue": 6975375,
+          "orders": 24055
+        },
+        "dup0_fx0_canc0_after_discount": {
+          "revenue": 7083541,
+          "orders": 24055
+        },
+        "dup0_fx0_canc0_gross": {
+          "revenue": 7306394,
+          "orders": 24055
+        },
+        "dup0_fx0_canc1_net": {
+          "revenue": 7056752,
+          "orders": 24329
+        },
+        "dup0_fx0_canc1_after_discount": {
+          "revenue": 7164917,
+          "orders": 24329
+        },
+        "dup0_fx0_canc1_gross": {
+          "revenue": 7388840,
+          "orders": 24329
+        },
+        "dup1_fx1_canc0_net": {
+          "revenue": 6975375,
+          "orders": 24055
+        },
+        "dup1_fx1_canc0_after_discount": {
+          "revenue": 7083541,
+          "orders": 24055
+        },
+        "dup1_fx1_canc0_gross": {
+          "revenue": 7306394,
+          "orders": 24055
+        },
+        "dup1_fx1_canc1_net": {
+          "revenue": 7056752,
+          "orders": 24329
+        },
+        "dup1_fx1_canc1_after_discount": {
+          "revenue": 7164917,
+          "orders": 24329
+        },
+        "dup1_fx1_canc1_gross": {
+          "revenue": 7388840,
+          "orders": 24329
+        },
+        "dup1_fx0_canc0_net": {
+          "revenue": 6975375,
+          "orders": 24055
+        },
+        "dup1_fx0_canc0_after_discount": {
+          "revenue": 7083541,
+          "orders": 24055
+        },
+        "dup1_fx0_canc0_gross": {
+          "revenue": 7306394,
+          "orders": 24055
+        },
+        "dup1_fx0_canc1_net": {
+          "revenue": 7056752,
+          "orders": 24329
+        },
+        "dup1_fx0_canc1_after_discount": {
+          "revenue": 7164917,
+          "orders": 24329
+        },
+        "dup1_fx0_canc1_gross": {
+          "revenue": 7388840,
+          "orders": 24329
+        }
+      }
+    }
+  },
+  "duplicates": {
+    "count": 2207,
+    "from": "2026-08-08",
+    "to": "2026-08-21",
+    "inflation_pct": 5.6
+  },
+  "signups": {
+    "daily": [
+      {
+        "date": "2026-09-19",
+        "actual": 35,
+        "tracked": 34,
+        "started": 114
+      },
+      {
+        "date": "2026-09-20",
+        "actual": 33,
+        "tracked": 33,
+        "started": 110
+      },
+      {
+        "date": "2026-09-21",
+        "actual": 23,
+        "tracked": 23,
+        "started": 75
+      },
+      {
+        "date": "2026-09-22",
+        "actual": 21,
+        "tracked": 21,
+        "started": 72
+      },
+      {
+        "date": "2026-09-23",
+        "actual": 31,
+        "tracked": 31,
+        "started": 99
+      },
+      {
+        "date": "2026-09-24",
+        "actual": 29,
+        "tracked": 29,
+        "started": 94
+      },
+      {
+        "date": "2026-09-25",
+        "actual": 25,
+        "tracked": 25,
+        "started": 83
+      },
+      {
+        "date": "2026-09-26",
+        "actual": 21,
+        "tracked": 21,
+        "started": 72
+      },
+      {
+        "date": "2026-09-27",
+        "actual": 30,
+        "tracked": 30,
+        "started": 97
+      },
+      {
+        "date": "2026-09-28",
+        "actual": 32,
+        "tracked": 32,
+        "started": 102
+      },
+      {
+        "date": "2026-09-29",
+        "actual": 40,
+        "tracked": 39,
+        "started": 125
+      },
+      {
+        "date": "2026-09-30",
+        "actual": 32,
+        "tracked": 32,
+        "started": 103
+      },
+      {
+        "date": "2026-10-01",
+        "actual": 30,
+        "tracked": 30,
+        "started": 96
+      },
+      {
+        "date": "2026-10-02",
+        "actual": 37,
+        "tracked": 36,
+        "started": 116
+      },
+      {
+        "date": "2026-10-03",
+        "actual": 21,
+        "tracked": 14,
+        "started": 69
+      },
+      {
+        "date": "2026-10-04",
+        "actual": 31,
+        "tracked": 19,
+        "started": 102
+      }
+    ],
+    "weekend": {
+      "tracked_now": 33,
+      "tracked_prev": 51,
+      "actual_now": 52,
+      "actual_prev": 51,
+      "tracked_drop_pct": 35
+    }
+  },
+  "churn": {
+    "by_channel": [
+      {
+        "segment": "affiliates",
+        "active_start": 302,
+        "churned": 80,
+        "churn_rate": 0.265
+      },
+      {
+        "segment": "influencer",
+        "active_start": 344,
+        "churned": 220,
+        "churn_rate": 0.64
+      },
+      {
+        "segment": "organic",
+        "active_start": 906,
+        "churned": 220,
+        "churn_rate": 0.243
+      },
+      {
+        "segment": "paid_search",
+        "active_start": 900,
+        "churned": 258,
+        "churn_rate": 0.287
+      },
+      {
+        "segment": "paid_social",
+        "active_start": 974,
+        "churned": 372,
+        "churn_rate": 0.382
+      },
+      {
+        "segment": "referral",
+        "active_start": 801,
+        "churned": 139,
+        "churn_rate": 0.174
+      }
+    ],
+    "by_plan": [
+      {
+        "segment": "IL 2_meals",
+        "active_start": 1135,
+        "churned": 481,
+        "churn_rate": 0.424
+      },
+      {
+        "segment": "IL 3_meals",
+        "active_start": 1401,
+        "churned": 339,
+        "churn_rate": 0.242
+      },
+      {
+        "segment": "IL 4_meals",
+        "active_start": 1021,
+        "churned": 209,
+        "churn_rate": 0.205
+      },
+      {
+        "segment": "UK 2_meals",
+        "active_start": 227,
+        "churned": 89,
+        "churn_rate": 0.392
+      },
+      {
+        "segment": "UK 3_meals",
+        "active_start": 262,
+        "churned": 107,
+        "churn_rate": 0.408
+      },
+      {
+        "segment": "UK 4_meals",
+        "active_start": 181,
+        "churned": 64,
+        "churn_rate": 0.354
+      }
+    ],
+    "by_country": [
+      {
+        "segment": "IL",
+        "active_start": 3557,
+        "churned": 1029,
+        "churn_rate": 0.289
+      },
+      {
+        "segment": "UK",
+        "active_start": 670,
+        "churned": 260,
+        "churn_rate": 0.388
+      }
+    ],
+    "reasons_q3": [
+      {
+        "reason": "price",
+        "n": 527
+      },
+      {
+        "reason": "delivery_issues",
+        "n": 278
+      },
+      {
+        "reason": "food_quality",
+        "n": 246
+      },
+      {
+        "reason": "too_much_food",
+        "n": 243
+      },
+      {
+        "reason": "lifestyle_change",
+        "n": 214
+      },
+      {
+        "reason": "switched_competitor",
+        "n": 156
+      },
+      {
+        "reason": "promo_ended",
+        "n": 129
+      },
+      {
+        "reason": "other",
+        "n": 100
+      }
+    ],
+    "summerfresh": {
+      "cohort": 407,
+      "churned": 349
+    },
+    "summerfresh_campaign_id": 550
+  }
+}

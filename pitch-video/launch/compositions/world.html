@@ -1,0 +1,53 @@
+<template>
+  <style>
+    @font-face{font-family:"Wix Madefor Display";src:url('assets/fonts/WixMadeforDisplay-ExtraBold.ttf');font-weight:800}
+    #root{position:absolute;inset:0;overflow:hidden;background:#E2D8FF;font-family:"Wix Madefor Display",sans-serif}
+    #w-canvas{position:absolute;left:0;top:0;width:1920px;height:1080px;display:block}
+    #w-t1{position:absolute;left:120px;top:120px;font-size:150px;font-weight:800;letter-spacing:-.04em;color:#101585;line-height:.95}
+  </style>
+  <div id="root" data-composition-id="world" data-width="1920" data-height="1080">
+    <canvas id="w-canvas" width="1920" height="1080"></canvas>
+    <div id="w-t1">AI is changing<br/>work.</div>
+  </div>
+  <script>
+    (function(){
+      const T = window.THREE;
+      const canvas = document.getElementById('w-canvas');
+      const renderer = new T.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1); renderer.setSize(1920, 1080, false);
+      renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
+      const scene = new T.Scene();
+      const cam = new T.PerspectiveCamera(28, 16/9, 0.1, 400);
+      scene.add(new T.HemisphereLight(0xffffff, 0xcdc5ff, 1.15));
+      const key = new T.DirectionalLight(0xfff4e8, 2.1); key.position.set(-14, 26, 18); key.castShadow = true;
+      key.shadow.mapSize.set(4096, 4096); key.shadow.camera.left=-40; key.shadow.camera.right=40; key.shadow.camera.top=40; key.shadow.camera.bottom=-40; key.shadow.camera.far=120; key.shadow.radius = 9; key.shadow.bias=-0.0004;
+      scene.add(key);
+      const ground = new T.Mesh(new T.PlaneGeometry(400, 400), new T.ShadowMaterial({ color: 0x101585, opacity: 0.16 }));
+      ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; scene.add(ground);
+      const rbox = (w,h,d,r,color) => {
+        const s = new T.Shape(); const x=-w/2, y=-d/2;
+        s.moveTo(x+r,y); s.lineTo(x+w-r,y); s.quadraticCurveTo(x+w,y,x+w,y+r); s.lineTo(x+w,y+d-r); s.quadraticCurveTo(x+w,y+d,x+w-r,y+d); s.lineTo(x+r,y+d); s.quadraticCurveTo(x,y+d,x,y+d-r); s.lineTo(x,y+r); s.quadraticCurveTo(x,y,x+r,y);
+        const b = Math.min(.12, h/4);
+        const g = new T.ExtrudeGeometry(s, { depth: h-2*b, bevelEnabled: true, bevelThickness: b, bevelSize: b, bevelSegments: 4, curveSegments: 10 });
+        g.rotateX(-Math.PI/2); g.translate(0, b, 0);
+        const m = new T.Mesh(g, new T.MeshStandardMaterial({ color, roughness: .82, metalness: 0 }));
+        m.castShadow = true; m.receiveShadow = true; return m;
+      };
+      const steps = [];
+      for (let i=0;i<7;i++){ const m = rbox(3, 1+i*1.0, 5, .5, i<1?0x101585:(i%2?0xB07FF6:0xBEA3E7)); m.position.set(-9+i*3.1, 0, 0); scene.add(m); steps.push(m); }
+      const st = { cx: 2, cy: 16, cz: 34, tx: 1, ty: 3, tz: 0, gap: 0 };
+      const draw = () => {
+        cam.position.set(st.cx, st.cy, st.cz); cam.lookAt(st.tx, st.ty, st.tz);
+        for (let i=2;i<5;i++){ steps[i].position.y = -st.gap*(2+i*1.0+1); }
+        renderer.render(scene, cam);
+      };
+      const tl = gsap.timeline({ paused: true, onUpdate: draw });
+      tl.fromTo(st,{cx:-8,cz:40},{cx:6,cz:30,duration:6,ease:'none'},0);
+      tl.fromTo(st,{gap:0},{gap:1,duration:1.2,ease:'power2.in'},2);
+      tl.fromTo('#w-t1',{opacity:0},{opacity:1,duration:.3},.2);
+      window.addEventListener('hf-seek', draw);
+      draw();
+      window.__timelines["world"] = tl;
+    })();
+  </script>
+</template>

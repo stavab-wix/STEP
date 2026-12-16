@@ -1,0 +1,25 @@
+#!/bin/zsh
+# Records the narration on this Mac with the local Kokoro voice. Run from this folder.
+export HYPERFRAMES_PYTHON=/Users/stavab/Documents/Hackaton/pitch-video/.venv-tts/bin/python
+say() { npx hyperframes tts "$2" -o "assets/vo/$1.wav" -v af_heart -s 1.06 --json >/dev/null 2>&1; echo "$1 $(ffprobe -v error -show_entries format=duration -of csv=p=0 assets/vo/$1.wav)"; }
+say s01a "A I is reshaping the workplace."
+say s01b "Entry-level tasks are increasingly automated, professional roles are evolving, and employer expectations are rising."
+say s02a "For graduates, the path into tech is narrowing."
+say s02b "They need experience to get hired, yet have fewer opportunities to gain it."
+say s02c "Academic knowledge alone is no longer enough."
+say s03a "Employers expect more from junior talent, but have fewer opportunities to train them on the job."
+say s03b "This threatens their future pipeline of experienced professionals and leaders."
+say s04a "Universities must prepare students for a rapidly evolving workplace."
+say s04b "Beyond academic knowledge, students need professional expertise, business thinking, critical judgment, collaboration skills, and the ability to work effectively with A I tools."
+say s05a "What if students could gain professional experience, before entering the workforce?"
+say s05b "Meet Step. An A I powered simulation platform, that brings the tech workplace into academic education."
+say s06a "Students become data analysts at Basil, a virtual company."
+say s06b "They work with A I powered colleagues, query databases, analyze business performance, and deliver insights to stakeholders."
+say s07a "An urgent message arrives from Marketing. Signups appear to be dropping."
+say s07b "Is it a business problem, or a data issue?"
+say s07c "Students investigate, validate A I generated outputs, collaborate, and communicate their findings."
+say s08a "Skills are assessed through the work itself."
+say s08b "Deliverables are checked against reference answers by fixed rules, while professional behaviors provide evidence of judgment, communication, collaboration, and ownership."
+say s09a "When the level ends, students get evidence-based feedback."
+say s09b "And mentors see the evidence behind every score, so technology supports human mentorship, rather than replacing it."
+say s10a "Step. Bridging the gap between academic knowledge and professional readiness."

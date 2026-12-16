@@ -1,0 +1,17 @@
+---
+import '../styles/global.css';
+import MentorApp from '../components/mentor/MentorApp';
+import { PRODUCT_NAME } from '../lib/content/company';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{PRODUCT_NAME} · Mentor</title>
+  </head>
+  <body>
+    <MentorApp client:only="react" />
+  </body>
+</html>
